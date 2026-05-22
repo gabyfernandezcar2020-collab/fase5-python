@@ -1,0 +1,30 @@
+# =========================================
+# FASE 5 - EVALUACIÓN FINAL POA
+# FUNDAMENTOS DE PROGRAMACIÓN
+# =========================================
+# Matriz:
+# [Nombre, Lunes, Martes, Miércoles, Jueves, Viernes]
+recursos = [
+    ["Ana", 8, 8, 9, 8, 8],
+    ["Carlos", 10, 9, 8, 9, 10],
+    ["Luisa", 7, 8, 8, 7, 8],
+    ["Mateo", 9, 9, 9, 8, 9]
+]
+def calcular_jornada(total_horas):
+    if total_horas > 40:
+        return "Sobretiempo"
+    else:
+        return "Horario Estándar"
+print("====================================")
+print("REPORTE DE HORAS SEMANALES")
+print("====================================")
+for persona in recursos:
+    nombre = persona[0]
+    total_horas = sum(persona[1:])
+    clasificacion = calcular_jornada(total_horas)
+    print("------------------------------------")
+    print("Nombre:", nombre)
+    print("Total de horas:", total_horas)
+    print("Clasificación:", clasificacion)
+print("------------------------------------")
+print("Fin del programa")
